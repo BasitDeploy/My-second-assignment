@@ -1,0 +1,118 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+html,body{
+    width: auto;
+    height: auto;
+    padding: 35px;
+    align-content: center;
+}
+.container{
+    display: flex;
+    justify-content: space-between;
+    margin: 15px;
+}
+.logo{
+    background-color: orangered;
+    font-weight: bold;
+    color: white;
+    font-size: x-small;
+    width: 35px;
+    height: 35px;
+}
+.btn{
+    border: none;
+    background-color: rgb(246, 249, 252);
+    color: aliceblue;
+    padding: 15px 32px;
+    text-align: center;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+.hero-container{
+    display: flex;
+    justify-content: space-around;
+}
+.hero-section{
+    width: 75vh;
+    margin: 12px;
+    flex-wrap: wrap;
+    display: flex;
+    flex-direction: row;
+    p{
+        opacity: 51%;
+    }
+    text-align: left;
+}
+.image-keyboard{
+    width: 325px;
+    border-radius: 12px;
+}
+.subheader{
+    display: flex;
+    justify-content: space-around;
+    gap: 35px;
+    align-items: center;
+    margin: 12px;
+    margin-left: 24px;
+
+}
+.BTN{
+    border: none;
+    background-color: orangered;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 12px;
+}
+.features{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 21px;
+    p{
+        opacity: 51%;
+    }
+}
+.photos{
+    border-radius: 12px;
+    filter: sepia(55);
+
+}
+.photos2{
+    border-radius: 12px;
+}
+.f1{
+    align-items: start;
+}
+.f2{
+    align-items: start;
+}
+.f3{
+    align-items: start;
+}
+.f4{
+    align-items: start;
+}
+.footer{
+    display: flex;
+    justify-content: space-around;
+    margin: 12px;
+    p{
+        opacity: 51%;
+    }
+}
+.tile{
+    width: 125px;
+    height: 75px;
+    background-color: aliceblue;
+    border-radius: 12px;
+}
+footer {
+    text-transform: capitalize;
+    color: #666;
+    text-align: center;
+    padding: 1rem;
+}
